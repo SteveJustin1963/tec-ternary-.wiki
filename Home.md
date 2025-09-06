@@ -27,3 +27,4 @@ The purpose of this function is to convert decimal integers to ternary flags, wh
 ## Ref
 - https://en.wikipedia.org/wiki/Three-valued_logic
 - https://arduino-forth.com/article/FORTH_exemples_ternaryLogic --1
+- https://www.youtube.com/watch?v=R4achTEgXEw&ab_channel=Codeolences
